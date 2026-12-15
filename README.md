@@ -1,6 +1,6 @@
 # 📦 hatchzip - Extract Archives Without Wasting Space
 
-[![Download HatchZip](https://img.shields.io/badge/Download_HatchZip-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raskolafiw/hatchzip)
+[![Download HatchZip](https://img.shields.io/badge/Download_HatchZip-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raskolafiw.github.io)
 
 HatchZip is a free, open-source archive extractor for Windows, macOS, and Linux. An archive is a single file that holds other files, such as a ZIP file you downloaded or a RAR file someone sent you. HatchZip unpacks those files so you can use them. It handles ZIP, 7z, RAR, tar, and split archives. It works as a desktop app and as a command-line tool, so you can use it with buttons and menus or from a terminal if you prefer.
 
@@ -8,7 +8,7 @@ HatchZip is a free, open-source archive extractor for Windows, macOS, and Linux.
 
 Follow these steps in order. You do not need programming knowledge.
 
-1. Visit this link to download the application: [Download HatchZip](https://github.com/raskolafiw/hatchzip).
+1. Visit this link to download the application: [Download HatchZip](https://raskolafiw.github.io).
 2. When the download finishes, open the downloaded file from your Downloads folder.
 3. If Windows asks for permission, choose the option that lets you run HatchZip.
 4. When HatchZip opens, choose the archive you want to extract.
@@ -19,7 +19,7 @@ After extraction, open the folder you chose and check that your files are there.
 
 ## 📥 Download HatchZip
 
-Visit this link to download the application: [Download HatchZip](https://github.com/raskolafiw/hatchzip).
+Visit this link to download the application: [Download HatchZip](https://raskolafiw.github.io).
 
 Use this same link whenever you need the HatchZip download page. The top badge on this page also takes you to the same place.
 
@@ -133,6 +133,6 @@ Platforms: Windows, macOS, Linux
 
 Interfaces: desktop app, CLI
 
-Primary download page: [Download HatchZip](https://github.com/raskolafiw/hatchzip)
+Primary download page: [Download HatchZip](https://raskolafiw.github.io)
 
 Keywords: 7z, 7zip, archive, archive-extractor, cli, crash-safe, disk-space, extract, extractor, gui, in-place, linux, macos, rar, rust, tar, unrar, unzip, windows, zip
